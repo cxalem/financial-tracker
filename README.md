@@ -7,6 +7,7 @@ A modern web application for tracking personal finances by importing bank statem
 - **Bank Statement Import**: Extract transactions from PDF bank statements
 - **Multi-Bank Support**: Combine transactions from multiple banks (Spanish banks, Revolut, etc.)
 - **Automatic Categorization**: Smart categorization of expenses using AI/pattern matching
+- **Manual Categorization**: Sometimes the automatic categorization doesn't get the right category. You can categorize your expenses manually by clicking the expense on the category list.
 - **Interactive Dashboard**: Visualize spending with charts and detailed transaction lists
 - **Manual Transaction Entry**: Add transactions manually through the UI
 - **Real-time Updates**: Edit categories and see instant updates to summaries
